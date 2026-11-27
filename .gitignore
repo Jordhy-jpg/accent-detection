@@ -1,0 +1,21 @@
+# React
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Konfigurasi lokal
+.env
+.env.*
+!.env.example
+*.log
+
+# Dataset dan cache eksperimen
+archive/
+cache_wav2vec/
+.ipynb_checkpoints/
