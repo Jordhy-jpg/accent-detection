@@ -51,3 +51,15 @@ Versi scikit-learn disamakan dengan versi yang digunakan untuk menyimpan model. 
 - **Gunakan mikrofon.** Izinkan akses mikrofon pada browser, mulai rekaman, baca paragraf bahasa Inggris dengan jelas, lalu hentikan rekaman untuk memproses hasilnya. Penyorotan kata saat membaca menggunakan model terpisah di `frontend/public/reading-en.tar.gz`.
 
 Model wav2vec + SVM Linear memperoleh akurasi **57,65%** pada 196 rekaman uji. Aplikasi selalu memilih salah satu dari 13 label yang dipelajari, termasuk saat menerima aksen di luar kelas latih.
+
+### Menyorot kata saat membaca
+
+Aktifkan **Highlight spoken words**, izinkan akses mikrofon, lalu mulai rekaman dan baca paragraf dari kata pertama. Vosk mengenali ucapan bahasa Inggris langsung di browser. Kata yang sudah dikenali akan berubah warna.
+
+Fitur ini memakai paket `vosk-browser` dan model `frontend/public/reading-en.tar.gz`. Paket dipasang melalui `npm ci` jika sudah tercatat di `package.json`, sedangkan file model sudah disertakan di repositori.
+
+Jika file model hilang, jalankan perintah ini dari folder `frontend` untuk mengunduhnya kembali:
+
+```powershell
+curl.exe -fL "https://ccoreilly.github.io/vosk-browser/models/vosk-model-small-en-us-0.15.tar.gz" -o ".\public\reading-en.tar.gz"
+```
