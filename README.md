@@ -1,4 +1,3 @@
-# TESTING 1 2 3
 # Accent Detection
 
 Aplikasi ini memprediksi aksen dari rekaman seseorang yang berbicara dalam bahasa Inggris. Pengguna dapat membaca paragraf melalui mikrofon atau mengunggah file MP3/WAV. Frontend menggunakan React dan Vite. Backend menggunakan FastAPI, wav2vec 2.0 untuk mengekstrak fitur suara, dan SVM Linear untuk memilih satu dari 13 label berdasarkan bahasa ibu penutur dalam data latih.
